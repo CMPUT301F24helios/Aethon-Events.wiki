@@ -1,4 +1,4 @@
-### **Event**
+# **Event**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
 | Maintain information about the event, ability to get and set the information | WaitingList, Entrant, Organizer, QRCode |
@@ -8,12 +8,12 @@
 |-------------------|------------------|
 | Maintain personal information, ability to join/unjoin waiting lists, update profile, receive notifications | Event, UserProfile, NotificationManager |
 
-### **UserProfile**
+# **UserProfile**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
 | Store and manage entrant’s personal information (name, email, contact, profile picture) | Entrant, MediaManager |
 
-### **Organizer**
+# **Organizer**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
 | Create and manage events, view waiting lists, send notifications, manage QR codes | Event, WaitingList, NotificationManager |
