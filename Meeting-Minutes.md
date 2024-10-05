@@ -7,7 +7,7 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
 
 ---
 
-### **Meeting Minutes by Date:**
+## **Meeting Minutes by Date:**
 <details>
   <summary><strong>Team Meeting 1st October 2024</strong></summary>
   
