@@ -46,5 +46,27 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
   ### Meeting submitted by:
   > Mike Jattu
 </details>
+<details>
+  <summary><strong>5th October 2024</strong></summary>
+  
+  ### Opening:
+  > This meeting was with the design people in our group.
+
+  ### Attendance:
+  > Design people were there - Abdulkadar, Yash and Vivek.
+
+  ### Topics Discussed:
+  > - A figma board was created where we decided the color palette of the application. 
+  > - Divided certain important pages and developed it for getting feedback on it from TA in the Tuesday Lab
+
+  ### Task Division:
+  > - Tasks were divided among team members to ensure efficient progress.
+
+  ### Next Meeting:
+  > The next meeting was scheduled to be held online on October 11th.
+
+  ### Meeting submitted by:
+  > Abdulkadar Zaveri
+</details>
 
 Feel free to reach out if you have any questions or require clarifications on any of the decisions made.
