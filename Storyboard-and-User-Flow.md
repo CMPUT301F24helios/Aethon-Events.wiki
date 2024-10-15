@@ -4,4 +4,4 @@
 
 
 # User Flow
-![User Flow](https://github.com/user-attachments/assets/6aada71a-f4d5-4818-aa1f-1a6eacc58d1e)
+![User Flow](https://github.com/user-attachments/assets/b37c4bde-6f2b-4166-8b1e-cf516dfbb4c1)
