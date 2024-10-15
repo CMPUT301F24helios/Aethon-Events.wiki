@@ -1,5 +1,6 @@
 # Storyboard
-![Storyboard](https://github.com/user-attachments/assets/6f46429d-28a1-4177-8eae-c71f0e0141cd)
+![Storyboard](https://github.com/user-attachments/assets/088cd1cf-adb6-443c-87a4-00cc116fd061)
+
 
 
 # User Flow
