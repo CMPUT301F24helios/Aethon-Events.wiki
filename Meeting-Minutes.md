@@ -68,5 +68,49 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
   ### Meeting submitted by:
   > Abdulkadar Zaveri
 </details>
+<details>
+  <summary><strong>11th October 2024</strong></summary>
+  
+  ### Opening:
+  > The team members came together and decided to assign items on the trello board for different pages
+
+  ### Attendance:
+  > Design people were there - Abdulkadar, Yash and Vivek.
+
+  ### Topics Discussed:
+  > - Final decision on the pages for the application.
+  > - divided and assigned pages to all members equally.
+
+  ### Task Division:
+  > - Tasks were divided among team members to ensure efficient progress.
+
+  ### Next Meeting:
+  > The next meeting was scheduled to be held online on October 14th.
+
+  ### Meeting submitted by:
+  > Abdulkadar Zaveri
+</details>
+<details>
+  <summary><strong>14th October 2024</strong></summary>
+  
+  ### Opening:
+  > This meeting was intended to discuss and finish the storyboard and userflow for the project part 2.
+
+  ### Attendance:
+  > Design people were there - Abdulkadar, Yash and Vivek.
+
+  ### Topics Discussed:
+  > - Small touchups on the developed pages.
+  > - Discussed the storyboard and created a userflow flowchart
+
+  ### Task Division:
+  > - Tasks were divided among team members to ensure efficient progress.
+
+  ### Next Meeting:
+  > The next meeting was scheduled to be held in person on October 15th.
+
+  ### Meeting submitted by:
+  > Abdulkadar Zaveri
+</details>
 
 Feel free to reach out if you have any questions or require clarifications on any of the decisions made.
