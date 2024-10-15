@@ -91,7 +91,7 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
   > Abdulkadar Zaveri
 </details>
 <details>
-  <summary><strong>14th October 2024</strong></summary>
+  <summary><strong>14th October 2024 - 1</strong></summary>
   
   ### Opening:
   > This meeting was intended to discuss and finish the storyboard and userflow for the project part 2.
@@ -111,6 +111,28 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
 
   ### Meeting submitted by:
   > Abdulkadar Zaveri
+</details>
+<details>
+  <summary><strong>14th October 2024 - 2</strong></summary>
+  
+  ### Opening:
+  > This meeting was intended to edit and finalize the project backlog on Github.
+
+  ### Attendance:
+  > Dhruv, Mike, and Malhar
+
+  ### Topics Discussed:
+  > - Reviewed half-way status and set story points/risk level accordingly
+  > - Imported google sheet over to github
+
+  ### Task Division:
+  > - Tasks were divided among team members to ensure efficient progress.
+
+  ### Next Meeting:
+  > The next meeting was scheduled to be held in person on October 15th.
+
+  ### Meeting submitted by:
+  > Dhruv Kairon
 </details>
 
 Feel free to reach out if you have any questions or require clarifications on any of the decisions made.
