@@ -134,5 +134,27 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
   ### Meeting submitted by:
   > Dhruv Kairon
 </details>
+<details>
+    <summary><strong>21st October 2024</strong></summary>
+     ### Opening:
+     > This meeting was intended to distribute the work for Half-Way Checkpoint
+
+  ### Attendance:
+  > Dhruv, Mike, Malhar,Abdul, Yash, Vivek
+
+  ### Topics Discussed:
+  > - Reviewed half-way tasks and discussed some methods which can help us distribute the work efficiently so that we don't suffer from merging problems from several different work done by several different people at the same time
+  > - Went through CRC cards made during Project 2 to understand the needed classes for implementation to get a clear idea for how to approach distribution of work accordingly
+
+  ### Task Division:
+  > - Initially tasks are divided among teammates to explore all the functions - model, view and controller needed for implementing each class or functionality mentioned in CRC cards. Based on this list, we will have an idea of what each section will have to consist for complete implementation, using which we can further classify work among ourselves for better and more efficient task distribution.
+
+  ### Next Meeting:
+  > The next meeting is scheduled to be held on October 21st 2024.
+
+  ### Meeting submitted by:
+  > Malhar Barbhaya
+
+</details>
 
 Feel free to reach out if you have any questions or require clarifications on any of the decisions made.
