@@ -135,8 +135,8 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
   > Dhruv Kairon
 </details>
 <details>
-    <summary><strong>21st October 2024</strong></summary>
-     ### Opening:
+  <summary><strong>21st October 2024 </strong></summary>
+  ### Opening:
      > This meeting was intended to distribute the work for Half-Way Checkpoint
 
   ### Attendance:
