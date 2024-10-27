@@ -41,7 +41,8 @@
 # **Admin**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Remove events, profiles, and images, browse events and profiles | Event, UserProfile, MediaManager |
+| Remove events | Event |
+| Remove profiles and images, browse events and profiles | UserProfile, MediaManager |
 
 # **MediaManager**
 | Responsibilities  | Collaborators    |
@@ -51,4 +52,28 @@
 # **Facility**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Manage facilities, remove facilities violating app policy | Admin |
+| Manage facilities and remove facilities violating app policy | Admin |
+
+# **WaitingListMapFeature**
+| Responsibilities                                                     | Collaborators       |
+|----------------------------------------------------------------------|---------------------|
+| Display a map with locations of entrants on the waiting list         | EventManager        |
+| Retrieve and manage entrant location data                            | MapService          |
+| Optionally verify entrant’s location with device geolocation         | GeolocationService  |
+| Dynamically update the map as new entrants join                      | MapService          |
+
+# **MapService**
+| Responsibilities                                       | Collaborators       |
+|--------------------------------------------------------|---------------------|
+| Render the map with markers                            | WaitingListMapFeature|
+| Fetch locations based on entrant data                  | Entrant             |
+| Add and manage markers on the map                      | WaitingListMapFeature|
+*/
+
+/*
+# **GeolocationService**
+| Responsibilities                                         | Collaborators       |
+|----------------------------------------------------------|---------------------|
+| Access device-provided location data                    | WaitingListMapFeature|
+| Provide geolocation verification support                 | WaitingListMapFeature|
+*/
