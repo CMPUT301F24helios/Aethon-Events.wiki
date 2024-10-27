@@ -60,18 +60,18 @@
 | Display a map with locations of entrants on the waiting list         | EventManager        |
 | Retrieve and manage entrant location data                            | MapService          |
 | Optionally verify entrant’s location with device geolocation         | GeolocationService  |
-| Dynamically update the map as new entrants join                      | MapService          |
+| Dynamically update the map as new entrants join                      |          |
 
 # **MapService**
 | Responsibilities                                       | Collaborators       |
 |--------------------------------------------------------|---------------------|
 | Render the map with markers                            | WaitingListMapFeature|
 | Fetch locations based on entrant data                  | Entrant             |
-| Add and manage markers on the map                      | WaitingListMapFeature
+| Add and manage markers on the map                      |
 
 
 # **GeolocationService**
 | Responsibilities                                         | Collaborators       |
 |----------------------------------------------------------|---------------------|
 | Access device-provided location data                    | WaitingListMapFeature|
-| Provide geolocation verification support                 | WaitingListMapFeature|
+| Provide geolocation verification support                 ||
