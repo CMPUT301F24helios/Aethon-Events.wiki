@@ -67,13 +67,11 @@
 |--------------------------------------------------------|---------------------|
 | Render the map with markers                            | WaitingListMapFeature|
 | Fetch locations based on entrant data                  | Entrant             |
-| Add and manage markers on the map                      | WaitingListMapFeature|
-*/
+| Add and manage markers on the map                      | WaitingListMapFeature
 
-/*
+
 # **GeolocationService**
 | Responsibilities                                         | Collaborators       |
 |----------------------------------------------------------|---------------------|
 | Access device-provided location data                    | WaitingListMapFeature|
 | Provide geolocation verification support                 | WaitingListMapFeature|
-*/
