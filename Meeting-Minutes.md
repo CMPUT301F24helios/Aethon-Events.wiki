@@ -136,8 +136,9 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
 </details>
 <details>
   <summary><strong>21st October 2024 </strong></summary>
+  
   ### Opening:
-     > This meeting was intended to distribute the work for Half-Way Checkpoint
+  > This meeting was intended to distribute the work for Half-Way Checkpoint
 
   ### Attendance:
   > Dhruv, Mike, Malhar,Abdul, Yash, Vivek
@@ -154,6 +155,7 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
 
   ### Meeting submitted by:
   > Malhar Barbhaya
+  > Mike Jattu
 
 </details>
 
