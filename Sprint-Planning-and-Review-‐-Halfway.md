@@ -35,6 +35,9 @@
 * US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
 
 * US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
+* US 01.06.01 As an entrant, I want to view event details within the app by scanning the promotional QR code
+* US 01.05.01 As an entrant, I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up
+* US 01.06.02 As an entrant, I want to be able to sign up for an event by scanning the QR code
 
 ---
 
