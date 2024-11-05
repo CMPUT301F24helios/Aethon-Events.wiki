@@ -23,21 +23,17 @@
 
 * US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants
 
-* US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
-
-* US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
-
-* US 02.01.03 As an organizer, I want to create and manage my facility profile.
-
 * US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants
-
-* US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events. This is the notification that they "won" the lottery.
 
 * US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event
 
 * US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
 
+> Malhar and Abdul:
 
+* US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
+
+* US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
 
 ---
 
