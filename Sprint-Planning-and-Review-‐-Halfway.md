@@ -10,6 +10,8 @@
 > 1. Mike Jattu: Complete Facility MVC and Waitlist MVC
 > 2. Dhruv Kairon: Completed Admin MVC and Entrant MVC
 > 3. Vivek Patel: Completed Organizer MVC and NotificationManager MVC
+> 4. Abdulkadar Zaveri: Completed the Event MVC
+> 5. Malhar: Completed the QR code MVC
 
 
 ---
