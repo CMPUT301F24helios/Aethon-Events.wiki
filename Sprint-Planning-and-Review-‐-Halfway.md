@@ -37,6 +37,13 @@
 
 * US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database
 
+> Vivek and Yash:
+
+* US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
+
+* US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password
+
+
 ---
 
 ### 3. Intermediate Sprint Review (Week Midpoint)
