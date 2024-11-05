@@ -8,6 +8,7 @@
 - **Goals**: Finish the MVC Layout for all the classes so that we have a backbone ready
 - **Team Members and Roles**: **Write your assigned MVC here**
 > 1. Mike Jattu: Complete Facility MVC and Waitlist MVC
+> 2. Dhruv Kairon: Completed Admin MVC and Entrant MVC
 
 
 ---
