@@ -12,6 +12,7 @@
 > 3. Vivek Patel: Completed Organizer MVC and NotificationManager MVC
 > 4. Abdulkadar Zaveri: Completed the Event MVC
 > 5. Malhar: Completed the QR code MVC
+> 6. Yash Mouje: Completed UserProfile MVC and MediaManager MVC
 
 
 ---
