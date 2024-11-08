@@ -14,14 +14,14 @@
 > 6. Yash Mouje: Completed UserProfile MVC and MediaManager MVC
 - **Review From TA** : 
 > Geolocation service is not optional
-> Some stories have missing labels in Story Board, or may be missing altogether
+> Some stories have missing labels in Story Board or may be missing altogether
 
 
 ---
 
 ### 2. Sprint Planning (Week Start)
 - **Date**: Oct 28, 2024
-- **User Stories Planned**:  **Write your User stories completed here**
+- **User Stories Planned**: 
 > 1. Mike Jattu and Dhruv : 
 
 * US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list
@@ -54,13 +54,13 @@
 ### 3. Intermediate Sprint Review (Week Midpoint)
 - **Date**: Nov 5, 2024
 - **Progress Summary**: Stories planned on sprint 2 are done with respect to their UI, just need to connect them all
-- **Next Steps**: Conect the UI pages and add testing
+- **Next Steps**: Connect the UI pages and add testing
 - **Review From TA** : 
 > Asked to focus on testing and codebase
 ---
 
 ### 4. Sprint Completion Review (Week End)
-- **Date**: Nov 7, 2024
+- **Date**: Nov 8, 2024
 - **User Stories Completed**:  
  > Completed User Stories
 - **Review with TA Mentor**: 
