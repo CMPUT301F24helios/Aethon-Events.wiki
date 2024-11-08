@@ -3,8 +3,7 @@
 ---
 
 ### 1. Sprint Overview
-- **Sprint 1**:
-- **Sprint Dates**: Oct 26, 2024 - Oct 28, 2024
+- **Sprint Dates**: Oct 26, 2024 - Nov 8, 2024
 - **Goals**: Finish the MVC Layout for all the classes so that we have a backbone ready
 - **Team Members and Roles**:
 > 1. Mike Jattu: Complete Facility MVC and Waitlist MVC
