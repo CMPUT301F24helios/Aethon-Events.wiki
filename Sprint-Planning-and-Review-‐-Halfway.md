@@ -6,13 +6,16 @@
 - **Sprint 1**:
 - **Sprint Dates**: Oct 26, 2024 - Oct 28, 2024
 - **Goals**: Finish the MVC Layout for all the classes so that we have a backbone ready
-- **Team Members and Roles**: **Write your assigned MVC here**
+- **Team Members and Roles**:
 > 1. Mike Jattu: Complete Facility MVC and Waitlist MVC
 > 2. Dhruv Kairon: Completed Admin MVC and Entrant MVC
 > 3. Vivek Patel: Completed Organizer MVC and NotificationManager MVC
 > 4. Abdulkadar Zaveri: Completed the Event MVC
 > 5. Malhar: Completed the QR code MVC
 > 6. Yash Mouje: Completed UserProfile MVC and MediaManager MVC
+- **Review From TA** : 
+> Geolocation service is not optional
+> Some stories have missing labels in Story Board, or may be missing altogether
 
 
 ---
@@ -51,11 +54,10 @@
 
 ### 3. Intermediate Sprint Review (Week Midpoint)
 - **Date**: Nov 5, 2024
-- **Progress Summary**: 
-- **Updates and Adjustments**:
-- **Challenges and Blockers**: 
-- **Next Steps**: 
-
+- **Progress Summary**: Stories planned on sprint 2 are done with respect to their UI, just need to connect them all
+- **Next Steps**: Conect the UI pages and add testing
+- **Review From TA** : 
+> Asked to focus on testing and codebase
 ---
 
 ### 4. Sprint Completion Review (Week End)
