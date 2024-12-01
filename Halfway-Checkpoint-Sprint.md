@@ -1,4 +1,4 @@
-# Sprint Planning and Review Layout
+# Sprint Planning and Review
 
 ---
 
