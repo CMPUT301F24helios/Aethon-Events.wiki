@@ -61,7 +61,5 @@
 
 ### 4. Sprint Completion Review (Week End)
 - **Date**: Nov 8, 2024
-- **User Stories Completed**:  
- > Completed User Stories
 - **Review with TA Mentor**: 
-- **Lessons Learned**: 
+> Include Javadocs, update the Storyboard
