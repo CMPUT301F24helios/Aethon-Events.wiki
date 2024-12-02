@@ -18,6 +18,11 @@
 |-------------------|------------------|
 | Create and manage events, view waiting lists, send notifications, manage QR codes | Event, WaitingList |
 
+# **mapActivity**
+| Responsibilities  | Collaborators    |
+|-------------------|------------------|
+| Create map and add markers for locations of Users in waitlist | Event, WaitingList |
+
 #  **WaitingList**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
