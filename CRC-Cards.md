@@ -28,29 +28,25 @@
 |-------------------|------------------|
 | Generate and store unique event QR codes, scan codes for event information | Event, Entrant |
 
-# **NotificationManager**
+# **DisplayActivity**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Handle notification sending and settings for users and organizers | Entrant, Organizer, Event |
+| Handle display of each event and subscribes user to receive notification from organizer if they join the waitlist | Entrant, Organizer, Event |
 
 # **InvitationManager**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
 | Handle sending and managing event invitations | Entrant, WaitingList, Event |
 
-# **Admin**
+# **AdminMainActivity**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Remove events | Event |
-| Remove users | UserProfile |
-| Remove profile image and event images, browse events and profiles | UserProfile, MediaManager, Event |
+| Remove events | Event, AdminEventActivity, |
+| Remove users | UserProfile, AdminUserActivity, UserAdapter, EventAdapter |
+| Remove profile image and event images, browse events and profiles | UserProfile, Event, UserProfileActivity |
 
-# **MediaManager**
-| Responsibilities  | Collaborators    |
-|-------------------|------------------|
-| Handle uploading and removing media like profile pictures and event posters | UserProfile, Event, Organizer |
 
-# **Facility**
+# **AdminFacilityActivity**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Manage facilities and remove facilities violating app policy | Admin |
+| Manage facilities and remove facilities violating app policy | AdminFacilityActivity, FacilityAdapter |
