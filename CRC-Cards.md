@@ -1,22 +1,22 @@
 # **Event**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Maintain information about the event, ability to get and set the information | WaitingList, Entrant, Organizer, QRCode |
+| Maintain information about the event, ability to get and set the information | WaitingList, Entrant, Organizer, QRCodeScannerActivity, DisplayActivity, QRCodeActivity |
 
 # **Entrant**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Maintain personal information, ability to join/unjoin waiting lists, update profile, receive notifications | Event, UserProfile, NotificationManager |
+| Maintain personal information, ability to join/unjoin waiting lists, update profile, receive notifications | Event, UserProfile,User |
 
 # **UserProfile**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Store and manage entrant’s personal information (name, email, contact, profile picture) | Entrant, MediaManager |
+| Store and manage entrant’s personal information (name, email, contact, profile picture) | Entrant |
 
-# **Organizer**
+# **OrganizerActivity**
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
-| Create and manage events, view waiting lists, send notifications, manage QR codes | Event, WaitingList, NotificationManager |
+| Create and manage events, view waiting lists, send notifications, manage QR codes | Event, WaitingList |
 
 #  **WaitingList**
 | Responsibilities  | Collaborators    |
@@ -32,11 +32,6 @@
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
 | Handle display of each event and subscribes user to receive notification from organizer if they join the waitlist | Entrant, Organizer, Event |
-
-# **InvitationManager**
-| Responsibilities  | Collaborators    |
-|-------------------|------------------|
-| Handle sending and managing event invitations | Entrant, WaitingList, Event |
 
 # **AdminMainActivity**
 | Responsibilities  | Collaborators    |
