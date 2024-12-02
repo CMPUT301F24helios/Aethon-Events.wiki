@@ -8,10 +8,10 @@
 - **Team Members and Roles**:
 > 1. Mike Jattu: Completed US - US 02.06.01, US 02.06.02, US 02.06.03, US 02.04.02
 > 2. Dhruv Kairon: Worked on Nav Bar
-> 3. Vivek Patel: 
+> 3. Vivek Patel: Worked on Profile Page Data Retrieval and Updates. Started working on implementing notifications.
 > 4. Abdulkadar Zaveri: Worked on Admin Features like the Facitlities and Events as well as tweaked some changes.
 > 5. Malhar: Made Admin page layout design, Admin features for browsing users, remove porfiles and fire base restriction to enter as admin so that not anyone can enter admin interface
-> 6. Yash Mouje:
+> 6. Yash Mouje: Worked on creating and managing Facilities, and handled the entrant to Organizer switch.
 - **Review From TA** : 
 > "Generate Map" Button should be visible only to the Events who have Geolocation enabled
 > Info about Notifications
