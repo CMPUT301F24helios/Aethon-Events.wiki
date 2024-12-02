@@ -158,5 +158,83 @@ Please refer to the meeting minutes below, organized by date. Click on the dates
   > Mike Jattu
 
 </details>
+<details>
+  <summary><strong>18th November 2024 </strong></summary>
+  
+  ### Opening:
+  > This meeting was intended to distribute the work for final Checkpoint
+
+  ### Attendance:
+  > Dhruv, Mike, Malhar,Abdul, Yash, Vivek
+
+  ### Topics Discussed:
+  > - Reviewed final tasks and distributed user stories to be done before meeting the TA on Tuesday Nov 26, 2024
+
+  ### Task Division:
+  > Each team member had to finish at least 2 user stories
+
+  ### Next Meeting:
+  > The next meeting is scheduled to be held on Nov 26th 2024.
+
+  ### Meeting submitted by:
+  > Mike Jattu
+
+</details>
+<details>
+  <summary><strong>21st October 2024 </strong></summary>
+  
+  ### Opening:
+  > This meeting was intended to show our TA the progress and get review on what we did
+
+  ### Attendance:
+  > Dhruv, Mike, Malhar,Abdul, Yash, Vivek
+
+  ### Topics Discussed:
+  > - Reviewed our work and got progress report.
+  > - We set a goal to finish the rest of the user stories by Nov 29, 2024
+
+  ### Next Meeting:
+  > The next meeting is scheduled to be held on Nov 29, 2024.
+
+  ### Meeting submitted by:
+  > Mike Jattu
+
+</details>
+<details>
+  <summary><strong>29 November 2024 </strong></summary>
+  
+  ### Opening:
+  > This meeting was intended to merge branches to main and resolve merge conflicts
+
+  ### Attendance:
+  > Dhruv, Mike, Malhar,Abdul, Yash, Vivek
+
+  ### Next Meeting:
+  > The next meeting is scheduled to be held on Nov 30 2024.
+
+  ### Meeting submitted by:
+  > Mike Jattu
+
+</details>
+<details>
+  <summary><strong>30 November 2024 </strong></summary>
+  
+  ### Opening:
+  > This meeting was intended to work on test cases
+
+  ### Attendance:
+  > Dhruv, Mike, Malhar,Abdul, Yash, Vivek
+
+  ### Topics Discussed:
+  > - Worked on testing and getting the test cases to work
+
+  ### Next Meeting:
+  > No further meetings.
+
+  ### Meeting submitted by:
+  > Mike Jattu
+
+</details>
+
 
 Feel free to reach out if you have any questions or require clarifications on any of the decisions made.
