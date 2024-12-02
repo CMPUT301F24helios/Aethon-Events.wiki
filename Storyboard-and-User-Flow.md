@@ -1,7 +1,6 @@
 # Storyboard
 You can also access the Storyboard here as well: [Figma Page](https://www.figma.com/design/A0Yx8neQ76UIzG8TPBzKwX/Helios-App?node-id=0-1&t=c9KkpHjZKOzfYjk3-1).
-![Final Storyboard](https://github.com/user-attachments/assets/88ebbfba-060e-46be-9390-751a92acf512)
-
+![Final Storyboard](https://github.com/user-attachments/assets/b23a0d94-f572-4543-94ae-32150a8bff21)
 
 # User Flow
 You can also access the User Flow here as well: [Figma Page](https://www.figma.com/design/A0Yx8neQ76UIzG8TPBzKwX/Helios-App?node-id=144-2383&t=c9KkpHjZKOzfYjk3-1).
