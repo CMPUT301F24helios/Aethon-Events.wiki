@@ -27,3 +27,6 @@
 - **Sprint Dates**: Dec 1, 2024 - Dec 2, 2024
 - **Goals**: Make tests and check if all deliverables are ready
 ---
+
+# UML Layout
+![finalUML301](https://github.com/user-attachments/assets/484ddc53-b625-4040-8775-fc21de5fd29d)
