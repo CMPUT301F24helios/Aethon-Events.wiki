@@ -10,4 +10,4 @@ You can also access the User Flow here as well: [Figma Page](https://www.figma.c
 ![User Flow (1)](https://github.com/user-attachments/assets/5664f570-9d68-4757-8776-0ee51cf72a6b)
 
 # Final User Flow
-![Final User Flow](https://github.com/user-attachments/assets/2e344930-e591-4a1e-bfde-398bad6cbc0a)
+![Final User Flow](https://github.com/user-attachments/assets/55eeef39-038e-4ca2-8dca-e2cb52ec0fbe)
