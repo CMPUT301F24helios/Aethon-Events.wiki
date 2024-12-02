@@ -7,4 +7,7 @@ You can also access the User Flow here as well: [Figma Page](https://www.figma.c
 ![User Flow](https://github.com/user-attachments/assets/6940120d-4bac-4fe2-9ee5-ac90627cf69c)
 
 # Half Way User Flow
-[User Flow.pdf](https://github.com/user-attachments/files/17982538/User.Flow.pdf)
+![User Flow (1)](https://github.com/user-attachments/assets/5664f570-9d68-4757-8776-0ee51cf72a6b)
+
+# Final User Flow
+![Final User Flow](https://github.com/user-attachments/assets/2e344930-e591-4a1e-bfde-398bad6cbc0a)
