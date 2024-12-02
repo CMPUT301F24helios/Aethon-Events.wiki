@@ -9,7 +9,7 @@
 > 1. Mike Jattu: Completed US - US 02.06.01, US 02.06.02, US 02.06.03, US 02.04.02
 > 2. Dhruv Kairon: Worked on Nav Bar
 > 3. Vivek Patel: 
-> 4. Abdulkadar Zaveri:
+> 4. Abdulkadar Zaveri: Worked on Admin Features like the Facitlities and Events as well as tweaked some changes.
 > 5. Malhar: 
 > 6. Yash Mouje:
 - **Review From TA** : 
