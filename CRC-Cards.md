@@ -42,7 +42,8 @@
 | Responsibilities  | Collaborators    |
 |-------------------|------------------|
 | Remove events | Event |
-| Remove profiles and images, browse events and profiles | UserProfile, MediaManager |
+| Remove users | UserProfile |
+| Remove profile image and event images, browse events and profiles | UserProfile, MediaManager, Event |
 
 # **MediaManager**
 | Responsibilities  | Collaborators    |
